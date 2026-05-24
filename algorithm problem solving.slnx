@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="algorithm problem solving/algorithm problem solving.vcxproj" Id="ad8a0d71-58bb-404b-aba0-03d2e7f1f80f" />
+</Solution>
